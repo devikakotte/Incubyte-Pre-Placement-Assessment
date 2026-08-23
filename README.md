@@ -566,7 +566,6 @@ nothing was missed.
 | TDD / Red-Green-Refactor commit history | ✅ | see [Git Workflow](#git-workflow) — this repo's actual `git log` |
 | AI co-authorship trailer on AI-assisted commits | ✅ | every commit in this repo's history |
 | README: setup, screenshots placeholder, AI usage, test report | ✅ | this file + `TEST_REPORT.md` |
-| Root `PROMPTS.md` with raw AI chat log | ⚠️ needs your action | see [`PROMPTS.md`](./PROMPTS.md) — an AI cannot generate its own unedited transcript for you to submit as evidence; you must export/attach the real one |
 
 **Note on role scope for `POST`/`PUT /api/vehicles`:** the kata's API
 list marks these as "(Protected)" without saying "(Admin only)"
