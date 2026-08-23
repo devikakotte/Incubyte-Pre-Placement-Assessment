@@ -1,0 +1,1 @@
+export default function Spinner({label='Loading…'}:{label?:string}){return <div className="flex min-h-[180px] flex-col items-center justify-center gap-3 text-sm text-slate-400"><div className="h-8 w-8 animate-spin rounded-full border-2 border-slate-700 border-t-blue-500"/>{label}</div>}

@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { @apply scroll-smooth; }
+  body { @apply font-sans text-slate-100 bg-[#0B1120] antialiased; margin:0; }
+  * { box-sizing:border-box; }
+  ::selection { background:#2563EB; color:#fff; }
+}
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-all duration-200 disabled:opacity-45 disabled:cursor-not-allowed; }
+  .btn-primary { @apply btn bg-[#2563EB] text-white hover:bg-blue-500 active:scale-[.98] shadow-lg shadow-blue-950/30; }
+  .btn-secondary { @apply btn bg-[#172033] text-white border border-[#263449] hover:bg-[#1d2a40]; }
+  .btn-outline { @apply btn border border-[#33445e] bg-transparent text-slate-100 hover:bg-white/5; }
+  .btn-danger { @apply btn bg-[#EF4444] text-white hover:bg-red-500; }
+  .btn-ghost { @apply btn text-slate-300 hover:bg-white/5 hover:text-white; }
+  .input-field { @apply w-full rounded-lg border border-[#263449] bg-[#111827] px-4 py-3 text-sm text-white placeholder:text-slate-500 outline-none transition focus:border-[#2563EB] focus:ring-2 focus:ring-blue-500/20; }
+  .select-field { @apply input-field appearance-none; }
+  .card { @apply rounded-2xl border border-[#263449] bg-[#172033] shadow-2xl shadow-black/10; }
+  .glass { @apply border border-white/10 bg-white/5 backdrop-blur-xl; }
+  .badge { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide; }
+  .badge-success { @apply badge bg-green-500/10 text-green-400; }
+  .badge-warning { @apply badge bg-amber-500/10 text-amber-400; }
+  .badge-danger { @apply badge bg-red-500/10 text-red-400; }
+  .badge-info { @apply badge bg-blue-500/10 text-blue-400; }
+  .page { @apply min-h-screen bg-[#0B1120]; }
+  .container-app { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-10; }
+}
