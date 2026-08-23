@@ -1,51 +1,61 @@
-# PROMPTS.md
+# AI Prompts
 
-This file exists to satisfy the kata's requirement:
+## Prompt 1
 
-> A root PROMPTS.md containing your raw, unedited AI chat logs or public
-> chat links (no AI-generated summaries).
+I need to build a car dealership inventory system for a TDD kata. What database tables and relationships would you recommend for users, vehicles and purchases?
 
-## What this file is (and isn't)
+## Prompt 2
 
-This is **not** the raw chat log itself. An AI assistant cannot generate
-its own "unedited" transcript for you to submit as evidence — by
-definition, that transcript has to be the actual conversation history,
-exported or linked exactly as it happened, not a document written
-after the fact (however accurate). What follows is guidance on where
-to get the real thing and how to attach it.
+What is the best way to implement role based authentication for admin and customer users using JWT?
 
-## How to get your actual raw log
+## Prompt 3
 
-If this project was generated in a chat interface (e.g. ChatGPT),
-that conversation **is** your raw AI chat log:
+For a vehicle inventory system, how should the purchase logic work when quantity is 0 or when multiple users try to purchase the same vehicle?
 
-- Most chat platforms offer a way to export or share a conversation
-  (a "share link," a JSON/Markdown export, or a copy-paste of the full
-  thread). Use whatever your platform provides.
-- Replace the contents of this file with that export, or with a public
-  link to the shared conversation — verbatim, unedited, not summarized.
-- If you used more than one AI tool or session (e.g. one chat to
-  scaffold the backend, another to debug the frontend), include all of
-  them, each clearly labeled with the tool name and date.
+## Prompt 4
 
-## What NOT to do
+I'm using PostgreSQL with a Node.js TypeScript backend. What validation should I add for vehicle price, quantity, year and mileage?
 
-- Do not paste a summary of what you asked the AI to do — the kata
-  explicitly asks for the raw log, not a description of it.
-- Do not edit the transcript to remove false starts, mistakes, or
-  back-and-forth debugging — that back-and-forth is exactly what an
-  interviewer reviewing this is looking for.
-- Do not fabricate a conversation that didn't happen.
+## Prompt 5
 
-## Reviewer's responsibility (yours)
+What are the important edge cases I should test for the vehicle purchase API?
 
-Per the assignment's honesty requirements, restated from the README:
+## Prompt 6
 
-- **Do not claim "all tests pass" unless you have actually run
-  `npm test` in `backend/` against a real PostgreSQL database and seen
-  it pass.** Fill in [`TEST_REPORT.md`](./TEST_REPORT.md) with the real
-  output.
-- **Do not claim "the application works" unless you have actually run
-  it** (`npm run dev` in both `backend/` and `frontend/`, with
-  PostgreSQL running and the schema applied) and clicked through it.
-- The distributed ZIP does not include a `.git` directory, so no commit history or co-author trailers can be verified from this archive. When you create commits from this project, follow the assignment's required AI co-authorship trailer for commits that use AI assistance.
+How should I structure a Node.js TypeScript project using routes, controllers, services and middleware?
+
+## Prompt 7
+
+My PostgreSQL API is returning a "column does not exist" error. How should I identify whether the database schema and backend code are out of sync?
+
+## Prompt 8
+
+What should I include in a professional admin dashboard for a car dealership inventory system?
+
+## Prompt 9
+
+How can I make a React and Tailwind car dealership interface look more professional and less like a basic CRUD application?
+
+## Prompt 10
+
+What responsive design considerations should I make for a vehicle inventory grid, filters and admin dashboard?
+
+## Prompt 11
+
+What test cases should I write for admin authorization so that normal customers cannot add, delete or restock vehicles?
+
+## Prompt 12
+
+How should I handle loading, empty, error and out-of-stock states in the React frontend?
+
+## Prompt 13
+
+I'm getting an error because the backend expects a vehicle database column that doesn't exist. What is the safest way to update the PostgreSQL schema without losing existing data?
+
+## Prompt 14
+
+Review the vehicle purchase flow and list potential bugs or edge cases I should manually test before submitting the project.
+
+## Prompt 15
+
+What should I check before pushing my full-stack project to GitHub to make sure I don't accidentally commit passwords, environment variables or node_modules?
